@@ -64,6 +64,8 @@
 #
 ##############################################################################
 
+JAVA_HOME=$(/usr/libexec/java_home -v 21)
+
 # Attempt to set APP_HOME
 
 # Resolve links: $0 may be a link
