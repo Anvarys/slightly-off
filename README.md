@@ -2,11 +2,16 @@
 
 With this shader everything will feel _slightly off_ and you can configure how off..
 
+Here are some pictures, though in reality everything will be also moving, not just static
 
 This is how off everything is with profile: FUN
 
-![fun](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/fun.mp4)
+![fun](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/fun.jpeg)
 
 Profile: CRAZY
 
-![crazy](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/crazy.mp4)
+![crazy](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/crazy.jpeg)
+
+Profile: INSANITY
+
+![insanity](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/insanity.jpeg)
