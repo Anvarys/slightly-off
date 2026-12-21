@@ -1,0 +1,10 @@
+option.RENDER_COLOR_COORD_OFFSET=Render RGB coord offset
+
+option.RENDER_COORD_OFFSET=Render coord offset
+option.CLOUDS_COLOR_OFFSET=Cloud color offset
+
+option.BLOCK_TEXTURES_SHIFT=Block textures shift
+option.BLOCK_TEXTURES_SHIFT_AXIS=Block textures shift axis
+value.BLOCK_TEXTURES_SHIFT_AXIS.0=XY
+value.BLOCK_TEXTURES_SHIFT_AXIS.1=X
+value.BLOCK_TEXTURES_SHIFT_AXIS.2=Y
