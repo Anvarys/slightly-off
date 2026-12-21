@@ -2,7 +2,7 @@
 
 With this shader everything will feel _slightly off_ and you can configure how off..
 
-Here are some pictures, though in reality everything will be also moving, not just static
+Here are some pictures, though in reality **everything will also be moving**, not just static
 
 This is how off everything is with profile: FUN
 
