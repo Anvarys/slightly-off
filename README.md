@@ -16,4 +16,4 @@ Profile: INSANITY
 
 ![insanity](https://raw.githubusercontent.com/Anvarys/slightly-off/refs/heads/master/assets/insanity.jpeg)
 
-Also in versions 26.x and higher the texture shifting works very differently from the versions below, you can try both and see which one is the best :)
+Also in versions 1.21.11 and higher the texture shifting works very differently from the versions below, you can try both and see which one is the best :)
