@@ -1,7 +1,7 @@
 #version 330 compatibility
 #define RENDER_COLOR_COORD_OFFSET 2 // [0 1 2 3 4 5 6 7 8 9 10]
 #define RENDER_COORD_OFFSET 2 // [0 1 2 3 4 5 6 7 8 9 10]
-#define SCREEN_COLOR_OFFSET 2 // [0 1 2 3 4 5 6 7 8 9 10]
+#define SCREEN_COLOR_OFFSET 0 // [0 1 2 3 4 5 6 7 8 9 10]
 
 uniform float frameTimeCounter;
 
