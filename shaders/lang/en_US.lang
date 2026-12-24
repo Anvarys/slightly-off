@@ -18,6 +18,20 @@ value.ENTITY_TEXTURES_SHIFT_AXIS.0=XY
 value.ENTITY_TEXTURES_SHIFT_AXIS.1=X
 value.ENTITY_TEXTURES_SHIFT_AXIS.2=Y
 
+option.SCREEN_SQUISH_X_AMPLITUDE=Screen squishing X
+option.SCREEN_SQUISH_Y_APMLITUDE=Screen squishing Y
+option.SCREEN_SQUISH_X_TYPE=Squish X type
+option.SCREEN_SQUISH_Y_TYPE=Squish Y type
+
+value.SCREEN_SQUISH_X_TYPE.0=None
+value.SCREEN_SQUISH_X_TYPE.1=Middle compressed
+value.SCREEN_SQUISH_X_TYPE.2=Middle magnified
+value.SCREEN_SQUISH_X_TYPE.3=Changes in time
+value.SCREEN_SQUISH_Y_TYPE.0=None
+value.SCREEN_SQUISH_Y_TYPE.1=Middle compressed
+value.SCREEN_SQUISH_Y_TYPE.2=Middle magnified
+value.SCREEN_SQUISH_Y_TYPE.3=Changes in time
+
 profile.NOTHING=§7Nothing
 profile.DEFAULT=§aDefault
 profile.FUN=§eFun
