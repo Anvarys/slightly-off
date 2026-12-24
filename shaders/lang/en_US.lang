@@ -19,7 +19,7 @@ value.ENTITY_TEXTURES_SHIFT_AXIS.1=X
 value.ENTITY_TEXTURES_SHIFT_AXIS.2=Y
 
 option.SCREEN_SQUISH_X_AMPLITUDE=Screen squishing X
-option.SCREEN_SQUISH_Y_APMLITUDE=Screen squishing Y
+option.SCREEN_SQUISH_Y_AMPLITUDE=Screen squishing Y
 option.SCREEN_SQUISH_X_TYPE=Squish X type
 option.SCREEN_SQUISH_Y_TYPE=Squish Y type
 
@@ -32,8 +32,24 @@ value.SCREEN_SQUISH_Y_TYPE.1=Middle compressed
 value.SCREEN_SQUISH_Y_TYPE.2=Middle magnified
 value.SCREEN_SQUISH_Y_TYPE.3=Changes in time
 
+option.RGB_CHANNEL_DEPTH=RGB max depth
+option.RED_CHANNEL_DEPTH=Red max depth
+option.GREEN_CHANNEL_DEPTH=Green max depth
+option.BLUE_CHANNEL_DEPTH=Blue max depth
+option.MIN_RED_CHANNEL_DEPTH=Red min depth
+option.MIN_GREEN_CHANNEL_DEPTH=Green min depth
+option.MIN_BLUE_CHANNEL_DEPTH=RGB min depth
+option.RED_CHANNEL_DEPTH_CHANGE_IN_TIME=Red changes
+option.GREEN_CHANNEL_DEPTH_CHANGE_IN_TIME=Green changes
+option.BLUE_CHANNEL_DEPTH_CHANGE_IN_TIME=Blue changes
+
 profile.NOTHING=§7Nothing
 profile.DEFAULT=§aDefault
 profile.FUN=§eFun
 profile.CRAZY=§cCrazy
 profile.INSANITY=§4ABSOLUTE INSANITY
+
+screen.SQUISH=§dScreen squishing
+screen.TEXTURE_SHIFT=§aTexture shifting
+screen.COLOR_OFFSET=§cC§fo§el§fo§br §foffsets
+screen.RGB_DEPTH=§4R§aG§1B §fdepth manipulation
